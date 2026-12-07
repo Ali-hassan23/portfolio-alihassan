@@ -20,7 +20,7 @@ export function Experience() {
                 {job.role} <span className="timeline__org">at {job.org}</span>
               </h3>
               {job.location ? <p className="timeline__where">{job.location}</p> : null}
-              <p className="timeline__summary">{job.summary}</p>
+              {job.summary ? <p className="timeline__summary">{job.summary}</p> : null}
             </li>
           ))}
         </ol>

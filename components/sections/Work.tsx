@@ -5,7 +5,7 @@ import { caseStudies, cta, media, personal, workSection } from "@/content/site";
 // you at the desk and closed by the CTA.
 export function Work() {
   return (
-    <section id="work" className="work" data-sc-act="pan" data-sc-span="5.4" data-stage-anchor>
+    <section id="work" className="work" data-sc-act="pan" data-sc-span="3.6" data-stage-anchor>
       <div data-sc-stage className="work__stage">
         <div className="work__rail" data-sc-pan="0.04">
           <div className="work__lead">

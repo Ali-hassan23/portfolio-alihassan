@@ -58,9 +58,9 @@
   transition: background-color 240ms var(--sc-ease-out), border-color 240ms var(--sc-ease-out);
 }
 .topbar[data-scrolled="true"] {
-  background: color-mix(in oklab, var(--sc-canvas) 80%, transparent);
-  -webkit-backdrop-filter: blur(14px) saturate(1.2);
-  backdrop-filter: blur(14px) saturate(1.2);
+  /* Opaque-ish instead of backdrop blur: a live blur over scrolling content
+     is re-rasterised every frame and is a common cause of scroll jank. */
+  background: color-mix(in oklab, var(--sc-canvas) 94%, transparent);
   border-color: var(--line);
 }
 .topbar__mark {
@@ -809,9 +809,7 @@
     padding: 1.1rem 1.15rem 1.2rem;
     border: 1px solid var(--line);
     border-radius: 18px;
-    background: color-mix(in oklab, var(--sc-canvas) 80%, transparent);
-    -webkit-backdrop-filter: blur(8px);
-    backdrop-filter: blur(8px);
+    background: color-mix(in oklab, var(--sc-canvas) 92%, transparent);
     box-shadow: var(--shadow-soft);
     transition: border-color 240ms var(--sc-ease-out);
   }

@@ -4,7 +4,7 @@ import { process } from "@/content/site";
 // pipeline behind (the backdrop sets data-state on each step).
 export function Process() {
   return (
-    <section id="process" className="process" data-sc-act="pin" data-sc-span="3.4" data-stage-anchor>
+    <section id="process" className="process" data-sc-act="pin" data-sc-span="2.4" data-stage-anchor>
       <div data-sc-stage className="process__stage">
         <div className="sc-wrap process__inner">
           {/* Phones only: the pipeline sits above the heading. */}
